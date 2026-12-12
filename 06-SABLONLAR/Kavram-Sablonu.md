@@ -25,6 +25,31 @@ Bu kavramın hangi durumlarda kullanıldığını belirtiniz.
 - [[]]
     
 
+## İlgili Proje Notları
+
+- [[SQL-Komutlari]]
+    
+- [[SELECT]]
+    
+- [[WHERE]]
+    
+- [[INSERT]]
+    
+- [[UPDATE]]
+    
+- [[DELETE]]
+    
+- [[Spor-Salonu-Veritabani-Tasarimi]]
+    
+- [[Uyeler-Tablosu]]
+    
+- [[Tablo-Iliskileri]]
+    
+- [[Veritabani-Olusturma-SQL]]
+    
+- [[Ornek-Veri-Ekleme-SQL]]
+    
+
 ## Etiketler
 
-#veritabani #sql #temel
+#proje-gunlugu #sql #veritabani #uygulama #spor-salonu #github
